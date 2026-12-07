@@ -5,3 +5,4 @@ django-cors-headers>=4.7,<5.0
 python-dotenv>=1.0,<2.0
 Pillow>=11.2,<13.0
 psycopg[binary]>=3.2,<4.0
+inference-sdk>=1.10,<2.0
